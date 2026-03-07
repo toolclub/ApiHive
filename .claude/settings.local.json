@@ -13,7 +13,11 @@
       "Bash(pnpm install:*)",
       "Bash(pnpm exec:*)",
       "Bash(pnpm:*)",
-      "Bash(ls:*)"
+      "Bash(ls:*)",
+      "Bash(for f in \"D:/代码/toolclub/ApiHive/services/ai-service/main.py\" \"D:/代码/toolclub/ApiHive/services/ai-service/routers/ai_test.py\" \"D:/代码/toolclub/ApiHive/services/ai-service/services/ai_generator.py\")",
+      "Bash(do echo \"=== $f ===\")",
+      "Read(//d/代码/toolclub/ApiHive/apps/desktop/**)",
+      "Bash(done)"
     ]
   }
 }
