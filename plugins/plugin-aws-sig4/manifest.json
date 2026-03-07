@@ -1,0 +1,19 @@
+{
+  "id": "apihive-aws-sig4",
+  "name": "AWS Signature v4",
+  "version": "0.1.0",
+  "description": "Auto-generate AWS Signature Version 4 signed request headers",
+  "author": "ApiHive Contributors",
+  "homepage": "https://github.com/your-org/apihive/tree/main/plugins/plugin-aws-sig4",
+  "apiVersion": "^1.0.0",
+  "permissions": ["request:read", "request:write"],
+  "contributes": {
+    "authTypes": [
+      {
+        "id": "aws-sig4",
+        "title": "AWS Signature v4",
+        "component": "ui/Panel.vue"
+      }
+    ]
+  }
+}

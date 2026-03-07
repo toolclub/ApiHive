@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(touch:*)",
+      "Bash(export:*)",
+      "Bash(xargs wc:*)",
+      "Bash(*:*)",
+      "Bash(node:*)",
+      "Bash(python3 /tmp/write_view.py)",
+      "Read(//tmp/**)",
+      "Bash(xargs bash:*)",
+      "Bash(pnpm install:*)",
+      "Bash(pnpm exec:*)",
+      "Bash(pnpm:*)",
+      "Bash(ls:*)"
+    ]
+  }
+}

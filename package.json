@@ -1,0 +1,28 @@
+{
+  "name": "apihive",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "turbo run dev --filter=@apihive/desktop",
+    "dev:ai": "turbo run dev --filter=@apihive/ai-service",
+    "build": "turbo run build",
+    "build:win": "turbo run build:win --filter=@apihive/desktop",
+    "build:mac": "turbo run build:mac --filter=@apihive/desktop",
+    "build:linux": "turbo run build:linux --filter=@apihive/desktop",
+    "test": "turbo run test",
+    "test:e2e": "turbo run test:e2e",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,vue,js,json,md}\"",
+    "typecheck": "turbo run typecheck"
+  },
+  "devDependencies": {
+    "turbo": "^1.13.0",
+    "prettier": "^3.2.0",
+    "typescript": "^5.4.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}

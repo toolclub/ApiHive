@@ -1,0 +1,20 @@
+{
+  "id": "apihive-grpc",
+  "name": "gRPC",
+  "version": "0.1.0",
+  "description": "Import .proto files and test gRPC methods directly in ApiHive",
+  "author": "ApiHive Contributors",
+  "homepage": "https://github.com/your-org/apihive/tree/main/plugins/plugin-grpc",
+  "apiVersion": "^1.0.0",
+  "permissions": ["request:read", "request:write", "ui:panel", "fs:read"],
+  "contributes": {
+    "panels": [
+      {
+        "id": "grpc-panel",
+        "title": "gRPC",
+        "position": "request-tabs",
+        "component": "ui/Panel.vue"
+      }
+    ]
+  }
+}

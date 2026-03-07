@@ -1,0 +1,32 @@
+:root {
+  /* Font */
+  --font-sans: 'Inter', 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Consolas', monospace;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 13px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+
+  /* Border radius */
+  --radius-sm: 4px;
+  --radius: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+
+  /* Transitions */
+  --transition: 150ms ease;
+
+  /* Sidebar width */
+  --sidebar-icon-width: 48px;
+  --sidebar-width: 260px;
+
+  /* Method colors */
+  --color-get: #a6e3a1;
+  --color-post: #fab387;
+  --color-put: #89b4fa;
+  --color-delete: #f38ba8;
+  --color-patch: #f9e2af;
+  --color-head: #cba6f7;
+  --color-options: #94e2d5;
+}

@@ -1,0 +1,21 @@
+{
+  "id": "apihive-jwt-decoder",
+  "name": "JWT Decoder",
+  "version": "0.1.0",
+  "description": "Automatically decode JWT tokens in responses, visualizing Header and Payload",
+  "author": "ApiHive Contributors",
+  "homepage": "https://github.com/your-org/apihive/tree/main/plugins/plugin-jwt-decoder",
+  "apiVersion": "^1.0.0",
+  "permissions": ["response:read", "ui:panel"],
+  "contributes": {
+    "panels": [
+      {
+        "id": "jwt-panel",
+        "title": "JWT",
+        "position": "response-tabs",
+        "component": "ui/Panel.vue"
+      }
+    ],
+    "scriptHelpers": ["jwtDecode"]
+  }
+}

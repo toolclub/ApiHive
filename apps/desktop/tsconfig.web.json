@@ -1,0 +1,14 @@
+{
+  "extends": "@electron-toolkit/tsconfig/tsconfig.web.json",
+  "include": ["src/**/*"],
+  "compilerOptions": {
+    "composite": true,
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["src/*"],
+      "@apihive/core": ["../../packages/core/src"],
+      "@apihive/storage": ["../../packages/storage/src"],
+      "@apihive/plugin-sdk": ["../../packages/plugin-sdk/src"]
+    }
+  }
+}

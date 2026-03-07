@@ -1,0 +1,20 @@
+{
+  "id": "apihive-graphql-explorer",
+  "name": "GraphQL Explorer",
+  "version": "0.1.0",
+  "description": "GraphQL Schema browser with Query autocomplete and variable editor",
+  "author": "ApiHive Contributors",
+  "homepage": "https://github.com/your-org/apihive/tree/main/plugins/plugin-graphql-explorer",
+  "apiVersion": "^1.0.0",
+  "permissions": ["request:read", "request:write", "ui:panel"],
+  "contributes": {
+    "panels": [
+      {
+        "id": "graphql-panel",
+        "title": "GraphQL",
+        "position": "request-tabs",
+        "component": "ui/Panel.vue"
+      }
+    ]
+  }
+}
