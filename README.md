@@ -7,6 +7,7 @@
 **Free forever. Local first. AI powered.**
 
 Postman 的完全免费开源替代品 — 所有数据存本地，无需登录，内置 AI 测试生成
+<img width="1784" height="1108" alt="image" src="https://github.com/user-attachments/assets/b282f633-7e76-48a6-b396-f0cbd73eec20" />
 
 *A completely free, open-source alternative to Postman — all data stays local, no account required, with built-in AI test generation*
 
